@@ -1,0 +1,40 @@
+body {
+    background: linear-gradient(to bottom, #f08f8f, #f35e5e);
+    display: flex;
+    justify-content: center; /*aliha na direção do flax*/
+    align-items: center; /* alinha os elemento na direçao contraria do flex*/
+    height: 100vh;
+}
+
+#caixa {
+    background-color: #ffffff;
+    width: 350px; /* largura da caixinha*/
+    padding: 20px;
+    border: 1px solid #cccccc; /* coloca bordar, espessura e cor*/
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+#caixa:hover {
+    transform: translateY(-10px);
+}
+
+#input-tarefa {
+    width: 70%; /* largura calculada em cima do elemento pai (caixa)*/
+    padding: 10px; /* espaços internos do input*/
+    border-radius: 10px;
+    border: 1px solid #cccccc;
+}
+
+#botao-adicionar {
+    padding: 10px;
+    cursor: pointer;
+    border: 1px solid #cccccc;
+    border-radius: 10px;
+    background-color: #1a4d7a;
+    color: #ffffff;
+}
+
+#titulo {
+    text-align: center;
+}
